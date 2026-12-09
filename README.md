@@ -280,6 +280,41 @@ Click Deploy.
 
 After deployment, Vercel will provide a public URL for the application.
 
+
+## 🧪 Testing
+
+SequenceMind uses **Vitest** for unit testing its game logic and utility functions.
+
+### Run Tests
+
+Run tests in watch mode:
+
+```bash
+npm run test
+```
+
+Run all tests once:
+
+```bash
+npm run test:run
+```
+
+### Test Coverage
+
+The test suite verifies:
+
+- Random sequence generation
+- Sequence length progression
+- Player input validation
+- Game progress calculations
+- Personal-best retrieval
+- Personal-best persistence
+- Prevention of personal-best overwriting
+- Playback timer functionality
+
+Tests use mocked storage and fake timers to verify behavior without depending on actual browser storage or waiting for real playback delays.
+
+
 🧩 Project Goals
 
 SequenceMind was developed to demonstrate practical frontend development skills, including:
