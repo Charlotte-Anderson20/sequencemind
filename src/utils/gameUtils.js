@@ -6,7 +6,6 @@ export const BEST_KEY = 'sequencemind-personal-best-v1';
 // Generate one new random tile and append it to the sequence.
 export function createNextSequence(previous = [], random = Math.random) {
   const nextTile = Math.floor(random() * TILE_COUNT);
-
   return [...previous, nextTile];
 }
 
